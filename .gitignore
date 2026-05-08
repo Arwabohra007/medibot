@@ -1,0 +1,17 @@
+# Environment
+.env
+
+# Vector store (regenerate with create_memory_for_llm.py)
+vectorstore/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+.uv/
+
+# OS
+.DS_Store
+Thumbs.db
